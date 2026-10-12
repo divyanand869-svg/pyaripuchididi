@@ -68,7 +68,7 @@ export default function FinalSection() {
           transition={{ duration: 1.6, delay: 1.4 }}
           className="heading-display text-5xl md:text-7xl text-gold-light"
         >
-      Thankyou for being my SABSE PYARI puchu pudina didii...
+      Thankyou for being my SABSE PYARI puchiii pudina didii...
         </motion.p>
 
         <motion.p
